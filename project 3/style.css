@@ -1,0 +1,38 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    background: #020024;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 20, 121, 1) 19%, rgba(0, 212, 255, 1) 72%);
+}
+
+.container{
+    min-height: 80vh;
+    width:60%;
+    background: url('Image/1.jpeg') center/cover fixed no-repeat;
+    border:8px solid rgb(13, 221, 236);
+    margin:4rem auto;
+    border-radius:5px;
+    box-shadow:10px 10px 35px rgba(0,0,0,0.6);
+    position:relative;
+}
+.btn-left{
+    position:absolute;
+    top:50%;
+    left:-5%;
+    background-color: white;
+    padding:.4em .6em;
+    border-radius: 2em;
+    transform:translateY(calc(-50%));
+    cursor:pointer;
+}
+.btn-right{
+    position:absolute;
+    top:50%;
+    right:-5%;
+    background-color: white;
+    padding:.4em .6em;
+    border-radius: 2em;
+    transform:translateY(calc(-50%));
+    cursor:pointer;
+}
